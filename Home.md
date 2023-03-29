@@ -8,4 +8,6 @@ A Extração das Entidades foram realizadas pelo Google Cloud Plataform Natural 
 
 Também as colunas de Análise de Sentimentos passaram pela mesma API, a variância de sentimento é a variância dos sentimentos das frases presentes dentro do texto.
 
+Dataset está disponível aqui: https://github.com/MarcoGrutzmann/Dataset_Reddit_Desabafos/blob/main/dataset_reddit_desabafos.rar
+
 Em caso de dúvidas, me avise!
